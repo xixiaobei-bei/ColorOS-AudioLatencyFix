@@ -1,0 +1,6 @@
+id=coloros_audio_latency_fix
+name=ColorOS-AudioLatencyFix
+version=v1.2.0
+versionCode=120
+author=xixiao_bei
+description=Fix ColorOS rhythm-game cold-start silence / A/V desync: disable AudioFlinger standby & deep buffer, enable AAudio MMAP AUTO, keep both MMAP_NOIRQ and legacy AudioOut paths warm with -90dBFS dither. Self-heals permissions; Action re-applies and dumps diagnostics.

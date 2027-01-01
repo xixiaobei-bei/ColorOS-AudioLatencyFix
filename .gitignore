@@ -1,0 +1,12 @@
+# Local build outputs (no binaries in the source tree)
+dist/
+*.zip
+module/bin/
+
+# Runtime files produced on device
+module/audio-warm.pid
+
+# Editor / OS noise
+.DS_Store
+.vscode/
+.idea/

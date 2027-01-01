@@ -1,0 +1,13 @@
+# AOSP frameworks/av/services/audioflinger/Threads.cpp: getStandbyTimeInNanos()
+# Default 3000 ms. Raising it keeps the HAL output stream / PCM / DSP out of
+# standby so the next game round does not pay a cold-start bring-up penalty.
+ro.audio.flinger_standbytime_ms=86400000
+
+# AOSP frameworks/av/services/audiopolicy/managerdefault/AudioPolicyManager.cpp
+# (and Qualcomm policy_hal): do not force USAGE_MEDIA onto the deep-buffer path.
+audio.deep_buffer.media=false
+
+# AOSP AAudio MMAP policy: 1=NEVER, 2=AUTO (try MMAP, fallback legacy), 3=ALWAYS
+# 2 is the safe value; it enables MMAP/NOIRQ when the vendor HAL supports it.
+aaudio.mmap_policy=2
+aaudio.mmap_exclusive_policy=2

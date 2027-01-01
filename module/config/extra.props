@@ -1,0 +1,6 @@
+# Extra resetprop overrides, one NAME=VALUE per line.
+# Leave empty unless diag.sh showed a specific ColorOS/OPlus audio property
+# that you want to override. Avoid changing vendor.audio.* blindly.
+# Examples (uncomment only after checking getprop on your device):
+# ro.audio.ignore_effects=true
+# persist.vendor.audio.lowlatency=1
